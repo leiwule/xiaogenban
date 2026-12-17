@@ -83,4 +83,5 @@ https://leiwule.github.io/xiaogenban/user-agreement.html
 - APK：https://github.com/leiwule/xiaogenban/releases/download/v1.1.0/xiaogenban-v1.1.0.apk
 - Pages 来源：main / docs
 - 仓库只发布安装包、网页版和文档，不公开源代码。
-- v1.0.0 旧仓库和旧 Release 已删除；当前只保留 v1.1.0。
+- v1.0.0 旧 Release、旧 APK 和旧 main 文件已删除；当前 main 只保留 v1.1.0。
+- 仓库名沿用原地址；整个仓库的删除/重建需要 GitHub delete_repo 权限。
