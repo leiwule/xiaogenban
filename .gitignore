@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
+.env
+.env.*
+.vscode/
+.idea/
+
+# local preview artifacts
+.chrome-*
+landing-preview.png

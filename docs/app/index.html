@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-accent="jade">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#1f5d4c" />
+    <meta
+      name="description"
+      content="小跟班，为班主任设计的手机学生通讯录。学生、家长、电话、住址、住宿和沟通记录，都安静地放在一个地方。"
+    />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="小跟班" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="./favicon.png" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <title>小跟班 · 班主任的手机工作台</title>
+    <script>
+      try {
+        const stored = JSON.parse(localStorage.getItem('xiaogenban.store.v1') || 'null')
+        const settings = stored && stored.settings ? stored.settings : {}
+        const dark =
+          settings.theme === 'dark' ||
+          (settings.theme !== 'light' &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches)
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+        document.documentElement.dataset.accent = settings.accent || 'jade'
+      } catch (error) {
+        /* 首次打开时忽略 */
+      }
+    </script>
+    <script type="module" crossorigin src="./assets/index-D-4Gv1Ab.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-IeFWeJ6l.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>小跟班需要启用 JavaScript 才能使用。</noscript>
+  </body>
+</html>
